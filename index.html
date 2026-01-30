@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Project On Sell</title>
+
+<style>
+html,body{
+  margin:0;
+  padding:0;
+  width:100%;
+  height:100%;
+  background:#000;
+  overflow:hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FULL SCREEN BACKGROUND SITE */
+iframe{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100vw;
+  height:100vh;
+  border:none;
+}
+
+/* FLOATING PANEL */
+.panel{
+  position:fixed;
+  top:110px;
+  left:15px;
+  width:240px;
+  background:#0b0b0b;
+  border:1px solid #1e1e1e;
+  border-radius:6px;
+  box-shadow:0 0 14px rgba(0,255,120,.25);
+  color:#fff;
+  z-index:9999;
+  touch-action:none;
+}
+
+/* HEADER */
+.panel-header{
+  height:28px;
+  display:flex;
+  align-items:center;
+  padding-left:10px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+  border-bottom:1px solid #1f1f1f;
+}
+
+/* BODY */
+.panel-body{
+  padding:10px;
+  text-align:center;
+}
+
+.label{
+  font-size:10px;
+  color:#8a8a8a;
+  margin-bottom:4px;
+}
+
+.field{
+  width:100%;
+  height:34px;
+  background:#000;
+  border:1px solid #2a2a2a;
+  border-radius:4px;
+  color:#fff;
+  font-size:18px;
+  text-align:center;
+  margin-bottom:10px;
+  outline:none;
+}
+
+/* WHITE GLOW */
+.glow{
+  text-shadow:
+    0 0 4px rgba(255,255,255,.6),
+    0 0 8px rgba(255,255,255,.8),
+    0 0 14px rgba(255,255,255,.6);
+  border-color:#fff;
+}
+
+.status{
+  font-size:10px;
+  color:#00ff8c;
+  text-align:left;
+  line-height:1.5;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND SITE -->
+<iframe src="https://www.dmwin0.com/#/"></iframe>
+
+<!-- FLOATING UI -->
+<div class="panel" id="panel">
+  <div class="panel-header">𝗦𝗨𝗞𝗨𝗡𝗔 𝗦𝗨𝗥𝗘𝗦𝗛𝗢𝗧𝗦</div>
+  <div class="panel-body">
+    <div class="label">IDENTIFYING PERIOD...</div>
+    <input class="field" value="0936">
+
+    <div class="label">AI PREDICTION</div>
+    <input class="field glow" value="BIG 8">
+
+    <div class="status">
+      ▶ SERVER LIVE<br>
+      ▶ TARGET :  DMWIN WINGO<br>
+      ▶ PATTERN : LOCKED<br>
+      ▶ SYSTEM OPERATIONAL
+    </div>
+  </div>
+</div>
+
+<script>
+const panel = document.getElementById("panel");
+let sx=0,sy=0,ox=0,oy=0;
+
+panel.addEventListener("touchstart",e=>{
+  const t=e.touches[0];
+  sx=t.clientX; sy=t.clientY;
+  ox=panel.offsetLeft; oy=panel.offsetTop;
+});
+
+panel.addEventListener("touchmove",e=>{
+  e.preventDefault();
+  const t=e.touches[0];
+  panel.style.left = ox + (t.clientX - sx) + "px";
+  panel.style.top  = oy + (t.clientY - sy) + "px";
+});
+</script>
+
+</body>
+</html>
